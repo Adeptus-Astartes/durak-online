@@ -1,0 +1,8 @@
+.DS_Store
+# Keep the original desktop capture batch local. Some images contain QR codes.
+/docs/Screenshot 2026-12-26 at *.png
+# The README uses named gallery copies and a gameplay GIF.
+/docs/screenshot_[0-2].jpeg
+/docs/Generate_picture_of_202511231517.jpeg
+/docs/gameplay.MP4
+/docs/mobile/gameplay.mp4

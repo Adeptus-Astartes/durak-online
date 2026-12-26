@@ -4,7 +4,9 @@ Developed the classic card game to desktop and mobile browsers. Players could fa
 
 This archive includes desktop and mobile gameplay and some mock data, the admin dashboard, and a promotional image.
 
-![Defending against two sixes with diamonds as trumps and six cards in hand](docs/desktop/defense.png)
+## Technology
+
+The client used React, MobX, and Vite. A Node.js server handled matches over Socket.IO, with Express for the HTTP API and PostgreSQL for storage.
 
 ## A match from both sides
 
@@ -14,35 +16,24 @@ In the screenshot above, diamonds are trump. The defender can beat the six of sp
 
 ## Mobile gameplay
 
-| Home | Opening deal and defense | Mid-game | Victory |
-| --- | --- | --- | --- |
-| [![Durak home screen in Telegram](docs/mobile/home.jpeg)](docs/mobile/home.jpeg) | [![Animation of the opening deal and first defense](docs/mobile/preview.gif)](docs/mobile/preview.gif) | [![Cards fanned out below a table with several attacks in play](docs/mobile/match.jpeg)](docs/mobile/match.jpeg) | [![Victory message with a 0.095 TON reward](docs/mobile/victory.jpeg)](docs/mobile/victory.jpeg) |
+<table>
+  <tr>
+    <th width="25%">Home</th>
+    <th width="25%">Deal</th>
+    <th width="25%">Match</th>
+    <th width="25%">Victory</th>
+  </tr>
+  <tr>
+    <td width="25%"><a href="docs/mobile/home.jpeg"><img src="docs/mobile/home.jpeg" alt="Durak home screen in Telegram" width="100%"></a></td>
+    <td width="25%"><a href="docs/mobile/preview.gif"><img src="docs/mobile/preview.gif" alt="Animation of the opening deal and first defense" width="100%"></a></td>
+    <td width="25%"><a href="docs/mobile/match.jpeg"><img src="docs/mobile/match.jpeg" alt="Cards fanned out below a table with several attacks in play" width="100%"></a></td>
+    <td width="25%"><a href="docs/mobile/victory.jpeg"><img src="docs/mobile/victory.jpeg" alt="Victory message with a 0.095 TON reward" width="100%"></a></td>
+  </tr>
+</table>
 
 ## Setting up a match
 
 Players could join an open table, start a fast game, or create a private match and choose the stake. Hosts could invite a friend with a share link or QR code. For games that used TON, players could connect a mobile wallet through TON Connect.
-
-| Available games | Create a game |
-| --- | --- |
-| [![Open tables with options to join or start a fast game](docs/desktop/lobby.png)](docs/desktop/lobby.png) | [![Game settings with a private table option and a stake slider](docs/desktop/create-game.png)](docs/desktop/create-game.png) |
-
-| Game invitation | TON wallet connection |
-| --- | --- |
-| [![Waiting room with a QR code and a share button for inviting a friend](docs/desktop/invitation.png)](docs/desktop/invitation.png) | [![TON Connect QR code and supported mobile wallets](docs/desktop/ton-wallet.png)](docs/desktop/ton-wallet.png) |
-
-*The QR codes are part of the archived screenshots. Please don’t scan them.*
-
-## At the table
-
-Players could send eight emoji reactions, even before the first deal. The dealing animation showed cards moving from the deck into each player’s hand.
-
-| Emoji reactions | Dealing animation |
-| --- | --- |
-| [![Eight emoji reactions above the Get Ready button](docs/desktop/reactions.png)](docs/desktop/reactions.png) | [![Cards in midair during the opening deal](docs/desktop/dealing.png)](docs/desktop/dealing.png) |
-
-| Add to the attack | Win the match |
-| --- | --- |
-| [![Dragging another queen onto the table while the Pass button is available](docs/desktop/attack.png)](docs/desktop/attack.png) | [![Victory screen showing a reward of 285 coins](docs/desktop/victory.png)](docs/desktop/victory.png) |
 
 ## Beyond the table
 
@@ -63,11 +54,3 @@ The overview brought daily active users, match activity, and financial metrics t
 | Finances | Games |
 | --- | --- |
 | [![Hourly deposits, withdrawals, and revenue in GRAM](docs/admin/finances.png)](docs/admin/finances.png) | [![Hourly matches against players and bots, alongside the win rate against bots](docs/admin/games.png)](docs/admin/games.png) |
-
-## Advertising
-
-[![Durak ad featuring the game logo on a phone surrounded by cryptocurrency coins](docs/ads/durak.jpeg)](docs/ads/durak.jpeg)
-
-## Technology
-
-The client used React, MobX, and Vite. A Node.js server handled matches over Socket.IO, with Express for the HTTP API and PostgreSQL for storage.
